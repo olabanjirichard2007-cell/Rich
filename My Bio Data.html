@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Olabanji Richard | Engineer & Creator</title>
+  <style>
+    /* ====== Base Styles ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #e4edf9 100%);
+      color: #2d3748;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      padding: 40px;
+      margin-top: 30px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #2b6cb0;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #4a5568;
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin-bottom: 16px;
+      font-size: 1.05rem;
+    }
+
+    /* Bio section with fade effect */
+    #dynamic-bio {
+      margin: 20px 0;
+      padding: 16px;
+      background: #f0f9ff;
+      border-radius: 12px;
+      border-left: 4px solid #3182ce;
+      opacity: 1;
+      transition: opacity 0.4s ease;
+    }
+
+    #dynamic-bio.fade {
+      opacity: 0;
+    }
+
+    /* ====== Interactive Cards ====== */
+    .card {
+      background: #f8fafc;
+      border-left: 4px solid #3182ce;
+      padding: 16px;
+      margin: 20px 0;
+      border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(49, 130, 206, 0.15);
+    }
+
+    .card h3 {
+      color: #2c5282;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 12px 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* ====== Fun Toggle Section ====== */
+    .toggle-section {
+      display: flex;
+      gap: 12px;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+
+    .toggle-btn {
+      background: #e2e8f0;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+      font-weight: 600;
+    }
+
+    .toggle-btn:hover {
+      background: #cbd5e0;
+    }
+
+    .toggle-btn.active {
+      background: #3182ce;
+      color: white;
+    }
+
+    /* ====== Contact CTA ====== */
+    .cta {
+      text-align: center;
+      margin-top: 30px;
+      padding: 20px;
+      background: #ebf8ff;
+      border-radius: 15px;
+      border: 2px dashed #90cdf4;
+    }
+
+    .cta p {
+      font-weight: 600;
+      color: #2b6cb0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #718096;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      .toggle-btn {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>👋 Hi, I’m <strong>Olabanji Richard</strong></h1>
+    <p class="subtitle">Electrical & Electronics Engineering Student @ Ladoke Akintola University of Technology</p>
+
+    <!-- Dynamic Bio Section -->
+    <div id="dynamic-bio">
+      I’m building the future—one circuit, one line of code, and one bold idea at a time. 
+      Passionate about smart systems, renewable energy, and making tech feel human.
+    </div>
+
+    <div class="card">
+      <h3>⚡ When I’m not in the lab...</h3>
+      <ul>
+        <li>🎧 Jamming to Afrobeats while sketching project ideas</li>
+        <li>💡 Tinkering with Arduino, Raspberry Pi, or anything that blinks</li>
+        <li>🤝 Connecting with creators, learners, and fellow dreamers</li>
+        <li>😄 Turning complex tech into fun, simple conversations</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🔌 Currently...</h3>
+      <ul>
+        <li>Building this personal website (you’re on it!)</li>
+        <li>Learning web development to bridge hardware + software</li>
+        <li>Exploring sustainable tech & clean energy solutions</li>
+        <li>Perfecting jollof rice with an engineer’s precision 🍛</li>
+      </ul>
+    </div>
+
+    <h3>✨ View me as:</h3>
+    <div class="toggle-section">
+      <button class="toggle-btn active" data-mode="default">🔧 The Engineer</button>
+      <button class="toggle-btn" data-mode="dreamer">🌍 The Dreamer</button>
+      <button class="toggle-btn" data-mode="vibes">🎮 The Vibes Guy</button>
+    </div>
+
+    <div class="cta">
+      <p>Got a collab idea, tech question, or just want to share a meme? <br> 
+         <strong>I reply to humans (and well-behaved bots)! 😄</strong></p>
+    </div>
+
+    <footer>
+      Made with ❤️ by Olabanji Richard • LAUTECH ‘25
+    </footer>
+  </div>
+
+  <script>
+    // Bio content for each mode
+    const bios = {
+      default: "I’m building the future—one circuit, one line of code, and one bold idea at a time. Passionate about smart systems, renewable energy, and making tech feel human.",
+      dreamer: "I believe technology should serve people and planet. One day, I’ll help power rural communities with clean, affordable energy—and maybe build a floating garden too. 🌱",
+      vibes: "Life’s too short for boring tech! I mix engineering with good music, great food, and even better company. If your project has soul, I’m in. 🎶✨"
+    };
+
+    const bioElement = document.getElementById('dynamic-bio');
+    const buttons = document.querySelectorAll('.toggle-btn');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Remove active class from all buttons
+        buttons.forEach(btn => btn.classList.remove('active'));
+        // Add active class to clicked button
+        button.classList.add('active');
+
+        const mode = button.getAttribute('data-mode');
+
+        // Fade out
+        bioElement.classList.add('fade');
+        
+        setTimeout(() => {
+          bioElement.textContent = bios[mode];
+          bioElement.classList.remove('fade');
+        }, 400);
+      });
+    });
+  </script>
+</body>
+</html>
